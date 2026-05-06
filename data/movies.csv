@@ -1,0 +1,134 @@
+movieId,title,genres
+1,Toy Story (2001),Adventure|Action|Crime
+2,Jumanji (2002),Comedy
+3,GoldenEye (2003),Adventure
+4,Four Rooms (2004),Romance|Adventure|Fantasy
+5,Get Shorty (2005),Action
+6,Copycat (2006),Comedy
+7,Shanghai Triad (2007),Romance
+8,Twelve Monkeys (2008),Action|Romance|Comedy
+9,Babe (2009),Thriller|Romance|Fantasy
+10,Dead Man Walking (2010),Horror
+11,Richard III (2011),Crime|Action|Animation
+12,Seven (2012),Fantasy|Drama|Crime
+13,Usual Suspects (2013),Comedy
+14,Mighty Aphrodite (2014),Adventure|Thriller
+15,Leaving Las Vegas (2015),Adventure|Drama
+16,Restoration (2016),Sci-Fi|Crime
+17,Mr. Holland Opus (2017),Horror
+18,White Squall (2018),Adventure|Fantasy|Thriller
+19,Bed of Roses (2019),Crime|Sci-Fi|Drama
+20,Big Green (2020),Comedy|Adventure|Action
+21,Broken Arrow (2021),Comedy|Crime|Adventure
+22,Dead Presidents (2022),Adventure
+23,From Dusk Till Dawn (2023),Crime|Horror
+24,Johnny Mnemonic (2000),Drama|Animation|Thriller
+25,Judge Dredd (2001),Comedy|Crime
+26,Mortal Kombat (2002),Thriller|Adventure|Animation
+27,Nick of Time (2003),Comedy|Animation|Horror
+28,Outbreak (2004),Crime|Romance
+29,Tommy Boy (2005),Thriller
+30,Desperado (2006),Action|Comedy
+31,Matrix (2007),Drama
+32,Gladiator (2008),Crime|Adventure
+33,Titanic (2009),Sci-Fi
+34,Inception (2010),Drama|Comedy|Horror
+35,Interstellar (2011),Thriller|Horror
+36,The Dark Knight (2012),Crime
+37,Fight Club (2013),Comedy
+38,Pulp Fiction (2014),Romance|Thriller|Crime
+39,Goodfellas (2015),Sci-Fi|Fantasy|Thriller
+40,Schindler List (2016),Comedy|Animation
+41,Forrest Gump (2017),Horror|Adventure|Action
+42,Silence of the Lambs (2018),Animation
+43,Shawshank Redemption (2019),Animation|Fantasy|Adventure
+44,American Beauty (2020),Fantasy|Sci-Fi
+45,No Country for Old Men (2021),Romance|Crime
+46,There Will Be Blood (2022),Action|Adventure|Romance
+47,Mulholland Drive (2023),Thriller|Drama
+48,Memento (2000),Crime
+49,Eternal Sunshine (2001),Animation|Horror
+50,Lost in Translation (2002),Crime
+51,Her (2003),Animation|Romance|Adventure
+52,Gravity (2004),Crime|Romance|Comedy
+53,Avatar (2005),Drama
+54,Star Wars IV (2006),Romance
+55,Star Wars V (2007),Action|Sci-Fi|Drama
+56,Star Wars VI (2008),Action|Adventure
+57,Star Wars I (2009),Crime|Comedy
+58,Star Wars II (2010),Comedy
+59,Star Wars III (2011),Adventure|Thriller|Horror
+60,Lord of the Rings I (2012),Romance
+61,Lord of the Rings II (2013),Animation
+62,Lord of the Rings III (2014),Horror|Romance|Animation
+63,Harry Potter I (2015),Romance|Sci-Fi
+64,Harry Potter II (2016),Comedy|Romance
+65,Harry Potter III (2017),Comedy|Crime|Fantasy
+66,Harry Potter IV (2018),Thriller|Drama|Horror
+67,Avengers (2019),Horror|Adventure|Comedy
+68,Iron Man (2020),Adventure
+69,Thor (2021),Action|Sci-Fi
+70,Captain America (2022),Comedy|Sci-Fi|Thriller
+71,Spider-Man (2023),Adventure
+72,Batman Begins (2000),Thriller|Action|Comedy
+73,Superman Returns (2001),Action
+74,Wonder Woman (2002),Adventure|Romance
+75,Aquaman (2003),Crime
+76,Black Panther (2004),Horror|Comedy|Romance
+77,Endgame (2005),Sci-Fi
+78,Infinity War (2006),Horror|Comedy|Thriller
+79,Doctor Strange (2007),Comedy|Adventure
+80,Ant-Man (2008),Thriller
+81,Guardians Galaxy (2009),Drama|Fantasy
+82,Deadpool (2010),Horror|Action
+83,Logan (2011),Thriller|Adventure|Action
+84,X-Men (2012),Drama|Adventure
+85,Wolverine (2013),Comedy
+86,Pirates Caribbean (2014),Romance
+87,Pirates Caribbean 2 (2015),Animation|Fantasy
+88,Fast Furious (2016),Crime
+89,Fast Furious 7 (2017),Comedy|Adventure
+90,John Wick (2018),Romance|Adventure
+91,John Wick 2 (2019),Thriller
+92,Mad Max Fury Road (2020),Action|Adventure|Comedy
+93,Edge of Tomorrow (2021),Fantasy
+94,Elysium (2022),Horror|Comedy
+95,District 9 (2023),Action|Animation
+96,Children of Men (2000),Action|Fantasy
+97,Blade Runner 2049 (2001),Horror|Crime
+98,Arrival (2002),Romance|Horror
+99,Ex Machina (2003),Comedy
+100,Moon (2004),Comedy|Action
+101,Source Code (2005),Romance|Action|Drama
+102,Looper (2006),Action
+103,Oblivion (2007),Horror|Romance|Sci-Fi
+104,Pacific Rim (2008),Action
+105,Ready Player One (2009),Adventure|Animation|Thriller
+106,Casino (2010),Adventure|Comedy|Fantasy
+107,Heat (2011),Sci-Fi
+108,Scarface (2012),Sci-Fi
+109,Godfather (2013),Action|Sci-Fi|Adventure
+110,Godfather II (2014),Thriller|Sci-Fi
+111,Leon Professional (2015),Romance|Drama|Crime
+112,City of God (2016),Thriller
+113,Oldboy (2017),Drama|Comedy|Crime
+114,Parasite (2018),Animation|Crime
+115,1917 (2019),Drama|Adventure
+116,Dunkirk (2020),Horror
+117,Hacksaw Ridge (2021),Sci-Fi|Adventure|Thriller
+118,American Sniper (2022),Comedy|Romance|Crime
+119,Lone Survivor (2023),Drama
+120,Zero Dark Thirty (2000),Comedy
+121,Saving Private Ryan (2001),Crime|Animation
+122,Full Metal Jacket (2002),Romance|Crime
+123,Platoon (2003),Thriller|Romance|Action
+124,Apocalypse Now (2004),Romance|Crime|Adventure
+125,Born 4th July (2005),Crime
+126,Whiplash (2006),Adventure
+127,Birdman (2007),Romance|Animation|Crime
+128,Spotlight (2008),Sci-Fi|Comedy
+129,Room (2009),Drama|Comedy|Crime
+130,Brooklyn (2010),Horror|Crime|Action
+131,Bridge of Spies (2011),Thriller
+132,Martian (2012),Crime|Action
+133,Revenant (2013),Drama
