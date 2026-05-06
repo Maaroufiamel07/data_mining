@@ -1,9 +1,10 @@
+
 # dm-recommender-\<nom1\>-\<nom2\>
 
 Système de recommandation de films basé sur le dataset MovieLens Small.  
 Projet de Fouille de Données — deux approches : **Clustering K-Means** + **Fouille de graphes**.
 
----
+
 
 ## Structure du projet
 
@@ -26,17 +27,17 @@ dm-recommender/
 └── README.md
 ```
 
----
+
 
 ## Installation
 
 ```bash
-git clone https://github.com/<user>/dm-recommender-<nom1>-<nom2>.git
-cd dm-recommender-<nom1>-<nom2>
+git clone https://github.com/<Maaroufiamel07>/data_mining.git
+cd project_data_mining
 pip install -r requirements.txt
 ```
 
----
+
 
 ## Données
 
@@ -46,7 +47,7 @@ Télécharger le dataset MovieLens Small depuis :
 
 Placer `ratings.csv` et `movies.csv` dans le dossier `data/`.
 
----
+
 
 ## Exécution
 
@@ -60,7 +61,7 @@ python src/recommender.py
 jupyter notebook notebooks/recommender_notebook.ipynb
 ```
 
----
+
 
 ## Approches implémentées
 
@@ -75,7 +76,7 @@ jupyter notebook notebooks/recommender_notebook.ipynb
 - Détection de communautés (algorithme de Louvain)
 - Recommandation : films à fort PageRank dans la même communauté
 
----
+
 
 ## Dépendances principales
 
@@ -87,8 +88,10 @@ jupyter notebook notebooks/recommender_notebook.ipynb
 | python-louvain | Détection de communautés |
 | matplotlib / seaborn | Visualisations |
 
----
 
 ## Auteurs
 - \<nom1\>
 - \<nom2\>
+
+# data_mining
+
